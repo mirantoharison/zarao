@@ -3,6 +3,20 @@
 Lecteur de médias malagasy (audio et vidéo) pour le bureau, construit avec **Tauri 2**. L'interface est en React ; la lecture
 passe par un petit backend Node/Express embarqué qui s'appuie sur **ffmpeg**.
 
+## Aperçu
+
+Lecteur local (interface en anglais ; l'interface est traduite) :
+
+![Lecteur local](docs/screenshots/01-lecteur.png)
+
+Paramètres, section Transcodage (préréglages, politique de lecture vidéo, encodeur H.264) :
+
+![Paramètres : Transcodage](docs/screenshots/03-transcodage.png)
+
+Paramètres, section Raccourcis (touches personnalisables) :
+
+![Paramètres : Raccourcis](docs/screenshots/04-raccourcis.png)
+
 ## Architecture
 
 | Couche | Rôle | Emplacement |
